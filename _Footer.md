@@ -37,6 +37,7 @@ MSA (Kafka 적용) | 10,000 | 1536ms | 17ms | 11946ms | 1240.29 | 0.00% | 368.7/
 <hr>
 <h3><strong>4️⃣ 부하 테스트(JMeter) 기반 성능 분석</strong></h3>
 <p>✔ 1000건 → 10,000건으로 부하 증가하며 성능 측정</p>
+<p>🔍 Ramp-up = 10, Loop-count = 10으로 동일</p>
 <p>✔ Kafka Consumer 최적화 및 트랜잭션 분리로 성능 개선</p>
 <p>💡 <strong>결과:</strong></p>
 <p>✅ <strong>TPS(처리량) 66.2% 증가 (308 → 512/sec)</strong></p>
