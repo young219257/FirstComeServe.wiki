@@ -53,7 +53,7 @@ MSA (Kafka 적용) | 10,000 | 1463ms | 17ms | 6194ms | 670.23 | 0.00% | 411.4/se
 <p>✅ <strong>Kafka 활용한 최적화 방법</strong></p>
 <p>✅ <strong>JMeter 부하 테스트 결과 포함하여 성능 개선 수치화</strong></p>
 <p>🔥 <strong>결과적으로 TPS(처리량) 33% 증가, 응답 시간 1초대 유지, 오류율 0% 달성!</strong> 🚀</p>
-<hr>
+
 <!-- notionvc: 296bc45d-628d-4f74-9d3a-a2992d1dc080 --><!--EndFragment-->
 </body>
 </html>
